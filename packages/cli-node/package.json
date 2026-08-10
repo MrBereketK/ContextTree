@@ -1,0 +1,30 @@
+{
+  "name": "context-tree",
+  "version": "1.0.0",
+  "description": "AI-optimized directory scanner",
+  "main": "dist/index.js",
+  "bin": {
+    "context-tree": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "context",
+    "tree"
+  ],
+  "author": "Bek",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "commander": "^15.0.0",
+    "ignore": "^7.0.6"
+  }
+}
